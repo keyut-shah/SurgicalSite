@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions - SurgiTech</title>
+    <meta name="description"
+        content="Answers to common questions about SurgiTech's surgical instruments, shipping, quality, and ordering process.">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <script src="../assets/js/components.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+    <style>
+        .accordion-item {
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-md);
+            margin-bottom: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .accordion-header {
+            padding: 20px 24px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--text-heading);
+            transition: background-color 0.3s;
+        }
+
+        .accordion-header:hover {
+            background-color: #f8fafc;
+        }
+
+        .accordion-header::after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-weight: 400;
+        }
+
+        .accordion-header.active::after {
+            content: '-';
+        }
+
+        .accordion-body {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            background: white;
+            padding: 0 24px;
+            border-top: 1px solid transparent;
+        }
+
+        .accordion-header.active+.accordion-body {
+            border-top-color: var(--border-color);
+        }
+
+        .accordion-body p {
+            padding: 20px 0;
+            margin: 0;
+            color: var(--text-body);
+        }
+    </style>
+</head>
+
+<body>
+    <header-component></header-component>
+
+    <main>
+        <section class="section bg-light text-center" style="padding: 80px 0;">
+            <div class="container">
+                <h1>Frequently Asked Questions</h1>
+                <p style="font-size: 1.2rem; max-width: 700px; margin: 0 auto;">
+                    Everything you need to know about our products and services.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container" style="max-width: 900px;">
+                <!-- Product & Quality -->
+                <h3 style="margin-bottom: 20px; color: var(--primary-color);">Product & Quality</h3>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">What grade of stainless steel do you use?</div>
+                    <div class="accordion-body">
+                        <p>We primarily use high-grade German (AISI 410, 420) and Japanese stainless steel. The specific
+                            grade depends on the instrument's function—cutting instruments require harder steel (420),
+                            while retractors use more corrosion-resistant steel (304).</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Are your instruments autoclavable?</div>
+                    <div class="accordion-body">
+                        <p>Yes, all our reusable stainless steel instruments are fully autoclavable and designed to
+                            withstand repeated sterilization cycles (steam, EtO) without degrading.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Do you offer a warranty on your products?</div>
+                    <div class="accordion-body">
+                        <p>Yes, we offer a 3-year warranty against manufacturing defects. If an instrument fails due to
+                            a material or workmanship error, we will replace it free of charge.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Are your products CE marked and FDA compliant?</div>
+                    <div class="accordion-body">
+                        <p>Absolutely. We are ISO 13485:2016 certified, and our products carry the CE mark and are
+                            compliant with FDA regulations for medical devices.</p>
+                    </div>
+                </div>
+
+                <!-- Ordering & Shipping -->
+                <h3 style="margin: 40px 0 20px; color: var(--primary-color);">Ordering & Shipping</h3>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">What is the minimum order quantity (MOQ)?</div>
+                    <div class="accordion-body">
+                        <p>For standard catalog items, we have a low MOQ of just 10 units per item. For custom or
+                            private label orders, MOQs may vary. Please contact our sales team for specific details.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Do you ship internationally?</div>
+                    <div class="accordion-body">
+                        <p>Yes, we ship to over 50 countries worldwide via major carriers like DHL, FedEx, and UPS, as
+                            well as air and sea freight for larger shipments.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">What are your payment terms?</div>
+                    <div class="accordion-body">
+                        <p>We generally accept bank transfers (T/T). For smaller sample orders, we may accept other
+                            payment methods. Standard terms are 50% advance and 50% before shipment.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">How long does delivery take?</div>
+                    <div class="accordion-body">
+                        <p>In-stock items are shipped within 3-5 business days. Production orders typically take 3-4
+                            weeks depending on the volume and complexity of the order.</p>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <h3 style="margin: 40px 0 20px; color: var(--primary-color);">Services</h3>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Can you put my company logo on the instruments?</div>
+                    <div class="accordion-body">
+                        <p>Yes, we offer laser marking services. We can etch your company logo, SKU, or brand name onto
+                            the instruments for private labeling.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">Do you offer custom instrument design?</div>
+                    <div class="accordion-body">
+                        <p>Yes, our R&D team can work with you to design and prototype custom instruments. We will need
+                            technical drawings or a sample to get started.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer-component></footer-component>
+</body>
+
+</html>
